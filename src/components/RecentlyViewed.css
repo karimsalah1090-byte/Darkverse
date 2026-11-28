@@ -1,0 +1,85 @@
+.recently-viewed {
+    color: white;
+    padding: 40px 60px;
+    margin-bottom: 40px;
+}
+.recently-viewed h2 {
+    font-size: 20px;
+    color: #c51b1b;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 15px;
+}
+.recently-viewed-grid {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap:25px;
+}
+.recent-artist-card {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+.recent-artist-card:hover {
+    transform: translateY(-5px);
+    border-color: #c51b1b;
+}
+.recent-artist-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.recent-artist-card h3 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 10px
+}
+.recent-artist-card p {
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+.recent-artist-card a {
+    display: inline-block;
+    background-color: #c51b1b;
+    color: white;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+.recent-artist-card a:hover {
+    background-color: #a31515 ;
+}
+@media screen and (max-width: 1024px) {
+    .recently-viewed-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .recently-viewed {
+        padding: 40px 30px;
+    }
+}
+@media screen and (max-width: 600px) {
+    .recently-viewed-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    .recently-viewed {
+        padding: 30px 15px;
+    }
+    .recent-artist-card {
+        padding: 10px;
+    }
+    .recent-artist-card img {
+        height: 140px;
+    }
+    .recent-artist-card h3 {
+        font-size: 16px;
+    }
+}

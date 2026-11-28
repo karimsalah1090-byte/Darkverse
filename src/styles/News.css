@@ -1,0 +1,138 @@
+.news-page {
+    padding: 40px 5%;
+    min-height: 100px;
+    background: #111;
+    color: #fff;
+}
+.news-page h1 {
+    font-size: 2.5rem;
+    color: #e63946;
+    margin-bottom: 10px;
+}
+.news-page > p {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.news-card {
+    background: #1b1b1b;
+    border: 1px solid #292929;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.news-card:hover {
+    transform: translateY(-6px);
+    border-color: #e63946
+}
+.news-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+.news-content {
+    padding: 20px;
+}
+.news-content span {
+    display: inline-block;
+    color: #e63946;
+    font-size: 0.85reml;
+    font-weight: bold;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+.news-content h2 {
+    font-size: 1.15rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    color: #fff;
+}
+.news-content p {
+    color: #999;
+    font-size: 0.85rem;
+    margin-bottom: 18px;
+}
+.news-content a {
+    display: inline-block;
+    color: #e63946;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+.news-content a:hover {
+    color: #fff;
+}
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+.pagination button {
+    background: #1b1b1b;
+    color: #fff;
+    border: 1px solid #333;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.pagination button:hover:not(:disabled) {
+    background: #e63946;
+    border-color: #e63946;
+}
+.pagination button.active-page {
+    background: #e63946;
+    border-color: #e63946;
+}
+.pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+@media screen and (max-width: 1024px) {
+    .news-page {
+        padding: 35px 4%;
+    }
+    .news-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+    .news-card img {
+        height: 190px;
+    }
+}
+@media screen and (max-width: 600px) {
+    .news-page {
+        padding: 25px 15px;
+    }
+    .news-page h1 {
+        font-size: 28px;
+    }
+    .news-grid h1 {
+        font-size: 28px;
+    }
+    .news-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .news-grid img {
+        height: 200px;
+    }
+    .news-content {
+        padding: 15px;
+    }
+    .news-content h2 {
+        font-size: 17px;
+    }
+    .news-content p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+}
+   

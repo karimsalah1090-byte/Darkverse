@@ -1,0 +1,46 @@
+.album-details {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 12px;
+    color: #fff;
+}
+.album-cover {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.album-title {
+    margin-top: 20px;
+    color: #e63946;
+    font-size:32px;
+}
+.album-info {
+    margin: 15px 0 30px;
+    color: #bbb;
+}
+.track-list {
+    margin-top: 20px;
+}
+.track-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 10px;
+    border-bottom: 1px solid #333;
+    transition: background-color 0.3s ease;
+    border-radius: 5px;
+}
+.track-item:hover {
+    background-color:#292929 ;
+}
+.track-item a {
+    color: #e63946;
+    text-decoration: none;
+}
+.track-item a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,50 @@
+.lyrics-album-cover img {
+    width: 250px;
+    object-fit: cover;
+    height: 250px;
+    border-radius: 10px;
+}
+
+.lyrics-info h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.lyrics-details {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.lyrics-info {
+    display: block;
+    align-items: center;
+    padding:20px;
+}
+.lyrics-main {
+    display: flex;
+    align-items: center;
+}
+.lyrics-info p {
+    margin: 10px 0;
+}
+.lyrics-main {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.lyrics-content {
+    margin-top: 40px;
+    padding: 25px;
+    background-color: #171717;
+    border: 1px solid #292929;
+    border-radius: 10px;
+}
+.lyrics-content h2 {
+    color: #d62828;
+    margin-bottom: 15px;
+}
+.lyrics-content p {
+    line-height: 1.8;
+    white-space: pre-line;
+}

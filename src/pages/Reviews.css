@@ -1,0 +1,133 @@
+.reviews-page {
+    padding: 40px 5%;
+    color: #fff;
+}
+.reviews-page h1 {
+    color: #e63946;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+.reviews-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+.review-card {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 12px;
+    overflow: hidden;
+    /* padding-bottom: 20px; */
+    display: flex;
+    flex-direction: column;
+    min-height: 480px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.review-card:hover {
+    transform: translateY(-5px);
+    border-color: #b91c1c;
+}
+.review-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+/* .review-card h2,
+.review-card p,
+.review-Card span,
+.review-card a {
+    margin-left: 15px;
+    margin-right: 15px;
+} */
+.review-card h2 {
+    font-size: 1.15rem;
+    line-height: 1.5;
+    padding: 0 20px;
+    margin: 20px 0 10px;
+}
+.review-card p {
+    color: #bbb;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin: 0 20px 15px;
+    text-align: justify;
+    min-height: 90px;
+}
+.review-card span {
+    /* display: block; */
+    color: #888;
+    font-size: 0.9rem;
+    margin: 0 0 15px;
+    padding: 0 20px;
+    
+}
+.review-card a {
+    display: inline-block;
+    color: #e63946;
+    text-decoration: none;
+    font-weight: bold;
+    margin:  auto 20px 20px;
+}
+.review-card a:hover {
+    color: #ff5964;
+}
+.review-card time {
+    display: block;
+    color: #888;
+    font-size: 0.85rem;
+    margin: 0 20px 12px;
+}
+.reviews-card .review-artist {
+    color: #e63946;
+    font-size: 0.9rem;
+    margin: 0 20px 12px;
+}
+@media screen and (max-width: 1024px) {
+    .reviews-page {
+        padding: 35px 4%;
+    }
+    .reviews-container {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        gap: 20px;
+    }
+    .review-card img {
+        height: 200px;
+    }
+}
+@media screen and(max-width: 600px) {
+    .reviews-page {
+        padding: 25px 15px;
+    }
+    .reviews-page h1 {
+        font-size: 28px;
+    }
+    .reviews-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .review-card {
+        min-height: auto;
+    }
+    .review-card img {
+        height: 200px;
+    }
+    .review-card h2 {
+        font-size: 17px;
+        padding: 0 15px;
+    }
+    .review-card p {
+        font-size: 14px;
+        margin: 0 15px 15px;
+        min-height: auto;
+    }
+    .review-card span {
+        padding: 0 15px;
+    }
+    .review-card time {
+        margin: 0 15px 12px;
+    }
+    .review-card a {
+        margin: auto 15px 20px;
+    }
+}
