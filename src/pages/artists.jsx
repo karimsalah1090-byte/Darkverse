@@ -217,16 +217,27 @@ function Artists() {
 
                 {currentArtists.map((artist) => (
                 <div className="artist-card" key={artist.id}>
-                    {(artist.image || artistImages[artist.id]) ? (
-                        <img 
-                            src={artist.image || artistImages[artist.id]}
-                            alt={artist.name}
-                        />
-                    ) : (
-                        <div className="artist-image-placeholder">
-                            No image Available
-                        </div>
-                    )}
+                   {(artist.image || artistImages[artist.id]) ? (
+    <img
+        src={artist.image || artistImages[artist.id]}
+        alt={artist.name}
+        onError={(event) => {
+            if (
+                artist.image &&
+                artistImages[artist.id] &&
+                event.currentTarget.src !== artistImages[artist.id]
+            ) {
+                event.currentTarget.src = artistImages[artist.id]
+            } else {
+                event.currentTarget.style.display = "none"
+            }
+        }}
+    />
+) : (
+    <div className="artist-image-placeholder">
+        No image Available
+    </div>
+)}
                 <h3>{artist.name}</h3>
                 <p>{artist.genre}</p>
                 <p>{artist.country}</p>

@@ -1,9 +1,16 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
       "source": "/deezer/:path*",
-      "destination": "/api/deezer"
+      "destination": "/api/deezer/:path*"
+    },
+    {
+      "source": "/metal-injection/:path*",
+      "destination": "/api/metal-injection"
+    },
+    {
+      "source": "/blabbermouth/:path*",
+      "destination": "/api/blabbermouth"
     }
   ]
 }
