@@ -119,7 +119,7 @@ function Artists() {
 
     if (totalPages <= 5) {
         for (let i = 1; i <= totalPages; i++) {
-            visiplePages.push(i)
+            visiblePages.push(i)
         }
     } else if (currentPage <= 3) {
         visiblePages.push(1, 2, 3, "...", totalPages)
