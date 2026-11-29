@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/deezer/:path*",
-      "destination": "/api/deezer?path=:path*"
+      "destination": "/api/deezer/:path*"
     },
     {
       "source": "/metal-injection/:path*",
