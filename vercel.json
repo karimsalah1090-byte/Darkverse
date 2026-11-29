@@ -1,8 +1,9 @@
 {
-    "rewrites" [
-        {
-            "source": "/deezer/:path",
-            "destination": "/api/deezer/:path"
-        }
-    ]
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/deezer/:path*",
+      "destination": "/api/deezer/:path*"
+    }
+  ]
 }
