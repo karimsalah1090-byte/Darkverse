@@ -1,13 +1,13 @@
-import andjjusticeforallcover from "../assets/albums/...and-justice-for-all.jpg"
+import andjjusticeforallcover from "../assets/albums/and-justice-for-all.jpg"
 import killEmAllCover from "../assets/albums/kill -em-all.jpeg"
-import metallicablackalbumcover from "../assets/albums/metallica-black-album.jpg"
 import RidethelightingCover from "../assets/albums/ride-the-lighting.jpg"
 import MasterofPuppetscover from "../assets/albums/master-of-puppets.jpg"
+import metallicablackalbumcover from "../assets/albums/metallica-black-album.jpg"
 import loadCover from "../assets/albums/load.jpg"
 import reloadCover from "../assets/albums/reload.jpg"
 import stAngerCover from "../assets/albums/st-anger.jpg"
 import deathMagneticCover from "../assets/albums/death-magnetic.jpg"
-import hardwiredCover from "../assets/albums/hardwired.jpg"
+import hardwiredCover from "../assets/albums/Hardwired.jpg"
 import seasonsCover from "../assets/albums/72-seasons.jpg"
 
 const albums = [

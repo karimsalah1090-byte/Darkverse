@@ -95,7 +95,7 @@
         height: 200px;
     }
 }
-@media screen and(max-width: 600px) {
+@media screen and (max-width: 600px) {
     .reviews-page {
         padding: 25px 15px;
     }

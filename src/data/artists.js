@@ -4,7 +4,7 @@ import Iron_MaidenImage from "../assets/artists/Iron_Maiden.jpg"
 import MegadethImage from "../assets/artists/Megadeth.jpg"
 import blackSabbathImage from "../assets/artists/black-sabbath.jpg"
 import judasPriestImage from "../assets/artists/judas-priest.jpg"
-import slayerImage from "../assets/artists/slayer.jpg"
+import slayerImage from "../assets/artists/Slayer.jpg"
 
 const artists = [
     {
