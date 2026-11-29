@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/deezer/:path*",
-      "destination": "/api/deezer/:path*"
+      "destination": "/api/deezer"
     }
   ]
 }
