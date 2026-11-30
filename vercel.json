@@ -11,6 +11,10 @@
     {
       "source": "/blabbermouth/:path*",
       "destination": "/api/blabbermouth-proxy"
-    }
+    },
+    {
+  "source": "/(.*)",
+  "destination": "/index.html"
+   }
   ]
 }
