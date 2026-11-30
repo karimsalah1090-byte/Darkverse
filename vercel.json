@@ -5,12 +5,12 @@
       "destination": "/api/deezer-proxy"
     },
     {
-      "source": "/metal-injection/:path*",
-      "destination": "/api/metal-injection"
+     "source": "/metal-injection/:path*",
+     "destination": "/api/metal-injection-proxy"
     },
     {
       "source": "/blabbermouth/:path*",
-      "destination": "/api/blabbermouth"
+      "destination": "/api/blabbermouth-proxy"
     }
   ]
 }
