@@ -1,7 +1,8 @@
-# darkVerse 🎸
-### A Metal Music Discovery Platform
+## 🎸 darkVerse – A Metal Music Discovery Platform
 
-darkVerse is a web application dedicated to metal music enthusiasts. It allows users to explore metal bands, discover albums and genres, and stay updated with the latest metal music news and reviews.
+darkVerse is a React-based web application built for metal music enthusiasts. It provides a platform to discover metal bands, explore artists and albums, browse different metal genres, and stay up to date with the latest metal music news and reviews.
+
+The application integrates external APIs and RSS feeds to deliver dynamic content, while providing interactive features such as search, sorting, filtering, pagination, and recently viewed artists.
 
 🌐 **Live Demo:** https://darkverse-three.vercel.app
 
