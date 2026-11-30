@@ -22,6 +22,7 @@ function News() {
             try {
                 const data = await getAllNews()
                 setNews(data)
+                setError(null)
 
             } catch(error) {
                 setError(error.message)
@@ -32,6 +33,9 @@ function News() {
 
         }
         fetchNews()
+
+        const interval = setInterval(fetchNews, 5 * 60 *1000)
+        return () => clearInterval(interval)
     }, [])
 
     if (loading) {

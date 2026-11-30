@@ -11,8 +11,8 @@ function Reviews() {
         async function fetchReviews() {
             try {
                 const data = await getMetalInjectionReviews()
-                // console.log(data[0].artists)
                 setReviews(data)
+                setError(null)
                 
             } catch(error) {
                 setError(error.message)
@@ -21,6 +21,9 @@ function Reviews() {
             }
         }
         fetchReviews()
+
+        const interval = setInterval(fetchReviews, 5 * 60 * 1000)
+        return () => clearInterval(interval)
     },[])
 
     if (loading) return <p>Loading Reviews...</p>
@@ -41,9 +44,9 @@ function Reviews() {
                             </span>
                         )}
                         <p>{review.excerpt}</p>
-                        {review.pubdate && (
+                        {review.pubDate && (
                             <time>
-                                {new Date(review.pubdate).toLocateDateString("en-GB")}
+                                {new Date(review.pubDate).toLocaleDateString("en-GB")}
                             </time>
                         )}
                         <span>By {review.creator}</span>

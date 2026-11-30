@@ -29,7 +29,9 @@ export function parseRSS(xmlText) {
 }
 
 export async function getMetalInjectionNews() {
-    const response = await fetch("/metal-injection/feed")
+    const response = await fetch("/metal-injection/feed" , {
+        cache: "no-store"
+    })
 
     if(!response.ok) {
         throw new Error("failed to fetch Metal Injection News")
@@ -44,7 +46,9 @@ export async function getMetalInjectionNews() {
 }
 
 export async function getBlabbermouthNews() {
-    const response = await fetch("/blabbermouth/feed")
+    const response = await fetch("/blabbermouth/feed", {
+        cache: "no-store"
+    })
 
     if(!response.ok) {
         throw new Error("Failed to fetch Blabbermouth News")
